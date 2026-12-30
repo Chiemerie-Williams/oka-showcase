@@ -1,0 +1,7 @@
+{
+  "name": "oka-showcase",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node --experimental-strip-types --test test/samples.test.ts" },
+  "engines": { "node": ">=22.6" }
+}
